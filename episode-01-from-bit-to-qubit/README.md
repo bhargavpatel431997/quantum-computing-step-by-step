@@ -2,6 +2,8 @@
 
 Code for the first episode of *Quantum Computing, Step by Step*.
 
+Watch the episode: https://youtu.be/bIXgo4jPFwI
+
 ## What the episode covers
 
 - A bit written as a vector, and the NOT gate written as a matrix

@@ -6,6 +6,8 @@ If you can write Python, know your logic gates, and can multiply a matrix by a v
 
 Every episode works the same way: one idea, one small worked example, then code. We grow our own simulator from scratch in NumPy and check every result in Qiskit.
 
+Start here: [Course overview video](https://youtu.be/L3V7xtggQFA)
+
 ## Setup
 
 ```
@@ -18,7 +20,7 @@ Each episode has its own folder. Folders are added as episodes are released.
 
 ### Part 1: One qubit
 
-- 1. From bit to qubit: [code](episode-01-from-bit-to-qubit)
+- 1. From bit to qubit: [video](https://youtu.be/bIXgo4jPFwI), [code](episode-01-from-bit-to-qubit)
 - 2. Measurement
 - 3. Gates: X, Z and H
 - 4. Complex amplitudes
