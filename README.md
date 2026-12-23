@@ -22,9 +22,9 @@ Each episode has its own folder. Folders are added as episodes are released.
 
 - 1. From bit to qubit: [video](https://youtu.be/bIXgo4jPFwI), [code](episode-01-from-bit-to-qubit)
 - 2. Measurement: [code](episode-02-measurement)
-- 3. Gates: X, Z and H
-- 4. Complex amplitudes
-- 5. The Bloch sphere
+- 3. Gates: X, Z and H: [code](episode-03-gates-x-z-h)
+- 4. Complex amplitudes: [code](episode-04-complex-amplitudes)
+- 5. The Bloch sphere: [code](episode-05-the-bloch-sphere)
 
 ### Part 2: Many qubits
 
