@@ -1,4 +1,5 @@
 """Episode 1: From Bit to Qubit. Our simulator, built by hand in NumPy."""
+# Numpy is easy but Qiskit is way more easier you will find out soon.
 import numpy as np
 
 # A bit as a vector: the top slot is "how much 0", the bottom slot is "how much 1".
