@@ -1,6 +1,7 @@
 # Quantum Computing, Step by Step
 
 Code for the video course *Quantum Computing, Step by Step*, a 24-episode series for computer science students.
+(Any questions please reach out to b.patel.physics@gmail.com)
 
 If you can write Python, know your logic gates, and can multiply a matrix by a vector, you have everything you need. No physics required.
 
