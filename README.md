@@ -30,7 +30,7 @@ Each episode has its own folder. Folders are added as episodes are released.
 ### Part 2: Many qubits
 
 - 6. Tensor products: [code](episode-06-tensor-products)
-- 7. CNOT and entanglement
+- 7. CNOT and entanglement: [code](episode-07-cnot-and-entanglement)
 - 8. A simulator for n qubits
 - 9. Reversible logic
 - 10. Teleportation
